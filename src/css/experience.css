@@ -1,0 +1,99 @@
+.experience-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.experience-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #333;
+}
+
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 40px; /* space for the stick */
+}
+
+/* Middle vertical stick */
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: #ff7f50; /* orange stick */
+  border-radius: 2px;
+}
+
+/* Each timeline item */
+.timeline-item {
+  position: relative;
+  padding-left: 20px;
+}
+
+/* Dot on the stick */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -20px;
+  top: 24px;
+  width: 14px;
+  height: 14px;
+  background-color: #ffffff;
+  border: 3px solid #ff7f50;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* Experience card */
+.experience-card {
+  background-color: #ff7f50;
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.experience-card h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.experience-card h4 {
+  margin: 6px 0 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.duration {
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.experience-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.experience-card li {
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience-timeline {
+    padding-left: 20px;
+  }
+  .experience-card {
+    padding: 20px;
+  }
+}
