@@ -26,14 +26,14 @@ const Footer = () => {
 
         <div className="footer-right">
           <h4>Contact Info</h4>
-          <p>📞 +91 9876543210</p>
-          <p>📧 rushikesh@example.com</p>
-          <p>📍 Pune, India - 411038</p>
+          <p>📞 +91 7709200299</p>
+          <p>📧 rushikamble462@example.com</p>
+          <p>📍 Pune, India - 41002</p>
           <div className="social-icons">
-            <a href="https://linkedin.com/in/rushikeshkamble" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
-            <a href="https://github.com/rushikeshkamble" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
+            <a href="https://www.linkedin.com/in/rushikesh-kamble-605a38293" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
+            <a href="https://github.com/CoderRushikesh" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
             <a href="mailto:rushikesh@example.com"><FaEnvelope /></a>
-            <a href="https://instagram.com/rushikeshkamble" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+            <a href="https://www.instagram.com/ii_rishi_ll/?next=%2F" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
             <a href="https://t.me/rushikeshkamble" target="_blank" rel="noopener noreferrer"><FaTelegram /></a>
           </div>
         </div>
